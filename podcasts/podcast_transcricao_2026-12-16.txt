@@ -9,11 +9,11 @@ Eu tô aqui pra te deixar por dentro do que tá rolando nesse mundão! Então pe
 
 Hoje é quarta feira, dia 16 de dezembro de 2026, e eu separei as principais notícias do Brasil e do mundo pra você. Bora lá!
 
-Começando pelo internacional: Segundo o Google News, Earthquake in northwest China kills at least 62, damages thousands of houses - Reuters
+Começando pelo internacional: Segundo o CNN, Becky Quick was so close with Warren Buffett that she was given a heads-up before his death was announced on December 1.
 
-Olha essa do mundo: Segundo o The Washington Post, The death of an unvaccinated 17-year-old brings the national toll to at least 18 this year.
+Olha essa do mundo: Segundo o Yahoo Entertainment, Castellanos has thrown 20 TDs to just three interceptions and took over as Tech's starter midway through the season.
 
-E pra fechar as notícias de fora: Segundo o Stocktwits.com, The debt-fueled hyperscaler company’s operating cash flow rose 210% to $6.4 billion in the quarter, but free cash flow was negative $24.4 billion after CapEx of roughly $31 billion.
+E pra fechar as notícias de fora: Segundo o Variety, The Academy has announced 2027 Oscars shortlists in 12 categories, including original score, original song, visual effects and international feature.
 
 E é isso, galera! Foram mais 3 notícias pra você não ficar por fora de nada.
 
@@ -34,17 +34,17 @@ Falou, galera! Claudião assinando embaixo!
 
 🌍 MUNDO:
 
-1. Earthquake in northwest China kills at least 62, damages thousands of houses - Reuters
-   📰 Google News
-   🔗 https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5
+1. Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift - CNN
+   📰 CNN
+   🔗 https://www.cnn.com/2026/12/15/media/cnbc-becky-quick-warren-buffett-trust-fund
 
-2. Ohio reports first measles death in more than four decades - The Washington Post
-   📰 The Washington Post
-   🔗 https://www.washingtonpost.com/health/2026/12/14/ohio-reports-first-measles-death-more-than-four-decades/
+2. After NCAA wins appeal of injunction, Texas Tech QB Thomas Castellanos is now ineligible just days before College Football Playoff - Yahoo Sports
+   📰 Yahoo Entertainment
+   🔗 https://sports.yahoo.com/college-football/breaking-news/article/after-ncaa-wins-appeal-of-injunction-texas-tech-qb-thomas-castellanos-is-now-ineligible-just-days-before-college-football-playoff-192228440.html
 
-3. ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance
-   📰 Stocktwits.com
-   🔗 https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG
+3. Oscars Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List) - Variety
+   📰 Variety
+   🔗 https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/
 
 ════════════════════════════════════════════════════════════════
 📊 ESTATÍSTICAS
@@ -52,4 +52,4 @@ Falou, galera! Claudião assinando embaixo!
 
 Total: 3 notícias
 Brasil: 0 | Mundo: 3
-Gerado em: 16/12/2026 às 04:14
+Gerado em: 16/12/2026 às 19:23

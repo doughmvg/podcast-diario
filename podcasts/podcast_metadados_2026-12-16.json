@@ -1,5 +1,5 @@
 {
-  "data_geracao": "2026-12-16T04:14:45.448604",
+  "data_geracao": "2026-12-16T19:23:54.163577",
   "data_podcast": "2026-12-16",
   "apresentador": "Claudião",
   "duracao_estimada": "1min 46s",
@@ -9,13 +9,13 @@
     "total_noticias": 3,
     "noticias_brasil": 0,
     "noticias_mundo": 3,
-    "caracteres": 1531,
+    "caracteres": 1543,
     "palavras": 266
   },
   "fontes_brasil": [],
   "fontes_mundo": [
-    "Google News",
-    "The Washington Post",
-    "Stocktwits.com"
+    "CNN",
+    "Yahoo Entertainment",
+    "Variety"
   ]
 }
